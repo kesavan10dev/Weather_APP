@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee&family=Monoton&family=Rubik+Glitch&family=Space+Grotesk:wght@300..700&display=swap");
+
+@import "tailwindcss";
+
+.searchbar {
+  @apply w-[90%] flex items-center gap-2 bg-white shadow-2xl shadow-white mx-auto mt-12 px-4 py-2.5 rounded-3xl;
+}
+
+.place{
+    @apply font-bold text-3xl pt-8;
+}
+
+.placeweatherdiv{
+    @apply flex flex-col items-center;
+}
+
+.img{
+    @apply h-[120px] w-[120px] my-8;
+}
+
+.temp{
+    @apply font-bold text-5xl;
+}
+
+.weatherdetailsdiv{
+    @apply flex justify-around my-10 mx-3;
+}
+
+.div{
+    @apply flex flex-col items-center gap-1 bg-white text-center h-fit min-w-[100px] p-4 rounded-3xl;
+}
+
+.pht{
+    @apply text-2xl text-blue-500;
+}
+
+.name{
+    @apply font-bold;
+}
+
+.precent{
+    @apply text-slate-950;
+}
